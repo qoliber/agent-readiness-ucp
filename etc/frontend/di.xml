@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Qoliber\AgentReadiness\Model\Discovery\Discovery">
+        <arguments>
+            <argument name="providers" xsi:type="array">
+                <item name="qoliber_ucp_catalog" xsi:type="object">Qoliber\AgentReadinessUcp\Model\UcpDiscovery</item>
+            </argument>
+        </arguments>
+    </type>
+</config>
